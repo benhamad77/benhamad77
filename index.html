@@ -1,82 +1,248 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Iberia Gateway</title>
-  <style>
-    body {
-      font-family: Arial;
-      margin: 0;
-      background: #f4f4f4;
-      text-align: center;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Iberia Gateway</title>
 
-    header {
-      background: #c60b1e;
-      color: white;
-      padding: 40px 20px;
-    }
+<style>
+body {
+  margin:0;
+  font-family: Arial, sans-serif;
+  background:#f5f7fa;
+}
 
-    h1 {
-      margin: 0;
-    }
+header {
+  background:white;
+  padding:15px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
 
-    .section {
-      padding: 40px 20px;
-    }
+header img {
+  height:60px;
+}
 
-    .card {
-      background: white;
-      margin: 20px auto;
-      padding: 20px;
-      max-width: 300px;
-      border-radius: 12px;
-      box-shadow: 0 0 10px rgba(0,0,0,0.1);
-    }
+.hero {
+  text-align:center;
+  padding:50px 20px;
+}
 
-    button {
-      background: #c60b1e;
-      color: white;
-      border: none;
-      padding: 10px 20px;
-      cursor: pointer;
-      border-radius: 5px;
-    }
+.hero h1 {
+  font-size:40px;
+  margin:10px 0;
+}
 
-    button:hover {
-      background: #a50918;
-    }
-  </style>
+.hero p {
+  font-size:18px;
+  color:#555;
+}
+
+.btn {
+  display:inline-block;
+  margin:10px;
+  padding:15px 25px;
+  background:#ff5a00;
+  color:white;
+  text-decoration:none;
+  border-radius:8px;
+  font-weight:bold;
+}
+
+.section {
+  padding:40px 20px;
+  text-align:center;
+}
+
+.box {
+  background:white;
+  margin:15px auto;
+  padding:20px;
+  border-radius:10px;
+  max-width:800px;
+}
+
+iframe {
+  width:100%;
+  max-width:800px;
+  height:400px;
+  border:none;
+  border-radius:10px;
+}
+
+.profile {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:center;
+  gap:20px;
+}
+
+.profile img {
+  width:200px;
+  border-radius:10px;
+}
+
+.footer {
+  background:#222;
+  color:white;
+  text-align:center;
+  padding:20px;
+}
+
+</style>
 </head>
 
 <body>
 
 <header>
-  <h1>Iberia Gateway</h1>
-  <p>Your Path to Spain</p>
+  <img src="logo.png">
+  <a class="btn" href="https://buy.stripe.com/14AaEZdxD6szgT5f250sU00" target="_blank">
+    Book Consultation
+  </a>
 </header>
 
+<div class="hero">
+  <h1>Iberia Gateway</h1>
+  <p><strong>Your Path To Spain</strong></p>
+  <p>Start your journey with a clear plan and professional guidance</p>
+
+  <a class="btn" href="https://buy.stripe.com/14AaEZdxD6szgT5f250sU00" target="_blank">
+    Book 60 Min Consultation – €30
+  </a>
+
+  <p>⏳ Limited consultation slots available weekly</p>
+</div>
+
 <div class="section">
-  <h2>Our Services</h2>
+  <h2>What We Help You With</h2>
 
-  <div class="card">
-    <h3>Visa Consultation</h3>
-    <p>Professional guidance for Spain visas</p>
-    <p><strong>€100</strong></p>
-    <button onclick="window.location.href='https://paypal.me/YOUR-LINK'">
-      Pay Now
-    </button>
+  <div class="box">
+    Visa Services (Schengen, Spain DNV, Passive Income, Study, Family Reunification)
   </div>
 
-  <div class="card">
-    <h3>Relocation Support</h3>
-    <p>Accommodation & settling services</p>
-    <p><strong>€150</strong></p>
-    <button onclick="window.location.href='https://wa.me/YOURNUMBER'">
-      Contact on WhatsApp
-    </button>
+  <div class="box">
+    Spain Services (Housing, Bank Account, Company Setup, Appointments, Translation)
   </div>
 
+  <div class="box">
+    Africa Business & Investment Consulting
+  </div>
+</div>
+
+<div class="section">
+  <h2>Why Consultation Matters</h2>
+  <div class="box">
+    Avoid costly mistakes and get a clear path tailored to your situation.
+  </div>
+</div>
+
+<div class="section">
+  <h2>How It Works</h2>
+
+  <div class="box">
+    1. Book a 60-minute consultation (€30)
+  </div>
+
+  <div class="box">
+    2. We define the best path for your case
+  </div>
+
+  <div class="box">
+    3. You receive a full service plan with costs
+  </div>
+
+  <div class="box">
+    4. Full support: documents, appointments, interviews
+  </div>
+
+  <div class="box">
+    5. Post-visa support: relocation & setup
+  </div>
+</div>
+
+<div class="section">
+  <h2>Watch & Learn</h2>
+
+  <iframe src="https://www.youtube.com/embed/-WorUPHvA6M"></iframe>
+
+</div>
+
+<div class="section">
+  <h2>About Us</h2>
+  <div class="box">
+    We provide professional consultation in visas, relocation, and investment.
+    We collaborate with certified offices and experienced legal professionals
+    in Spain, Europe, and the Gulf region.
+  </div>
+</div>
+
+<div class="section">
+  <h2>About Mohamed Hamad</h2>
+
+  <div class="profile">
+    <img src="profile.jpg">
+
+    <div>
+      <p>
+        Mohamed Hamad, MBA holder and immigration consultant specializing
+        in travel, relocation, and business setup.
+      </p>
+
+      <p>
+        He held leadership roles in major companies across the Gulf,
+        Turkey, and currently Spain.
+      </p>
+    </div>
+  </div>
+
+</div>
+
+<div class="section">
+  <h2>Trust & Transparency</h2>
+
+  <div class="box">
+    We do not guarantee visa approval, but we maximize your chances through
+    professional preparation and strong documentation.
+  </div>
+
+  <div class="box">
+    Our goal is to provide honest guidance and clear direction for your success.
+  </div>
+
+</div>
+
+<div class="section">
+  <h2>Client Experience</h2>
+
+  <div class="box">
+    Clients appreciate the clarity and honest guidance provided.
+  </div>
+
+  <div class="box">
+    Many found the consultation helpful in choosing the right path.
+  </div>
+
+</div>
+
+<div class="section">
+  <a class="btn" href="https://buy.stripe.com/14AaEZdxD6szgT5f250sU00" target="_blank">
+    Book Your Consultation Now
+  </a>
+
+  <br>
+
+  <a class="btn" style="background:#25D366"
+     href="https://wa.me/34610318987?text=Hello%20I%20have%20completed%20the%20payment%20for%20the%20consultation.%20My%20name%20is:"
+     target="_blank">
+    Contact on WhatsApp
+  </a>
+</div>
+
+<div class="footer">
+  © Iberia Gateway - Your Path To Spain
 </div>
 
 </body>
